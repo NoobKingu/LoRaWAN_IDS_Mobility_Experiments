@@ -1,4 +1,4 @@
-** Environment setup **
+## Environment setup
 Mint (VM) was used in creation and testing of ns-3 code. 
 Windows was used when creation and testing of the IDS code.
 
@@ -7,7 +7,7 @@ LoRaWAN Module Version Used ->
 
 jupyter notebook tested with Python 3.13.1, install required dependencies by running pip install -r "IDS Side/requirements.txt"
 
-** Folders **
+## Folders
 Folder "Simulation Side" contains ns-3 simulator code that can be placed into the ns3-dev/scratch folder and run with supported arguments. Each run creates a received (rx) and transmitted (tx) csv labeled with the speed and other arguments for easy identification.
 
 Folder IDS Side contains jupyter notebook that contains the IDS experiments (require the datasets generated from ns-3 simulation).
